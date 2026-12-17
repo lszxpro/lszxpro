@@ -11,9 +11,14 @@ Protótipo de jogo sandbox 3D estilo voxel que roda direto no navegador com Thre
 - **Jogar online:** [VoxelCraft no GitHub Pages](https://lszxpro.github.io/VoxelCraft-public/index.html)
 - **Repositório:** [lszxpro/VoxelCraft-public](https://github.com/lszxpro/VoxelCraft-public)
 
+<img width="1920" height="997" alt="VoxelCraft1" src="https://github.com/user-attachments/assets/ef7635a0-b83a-4d56-9b10-71d1b0a7c80b" />
+
+
 ### Glass Desk
 Coleção de widgets para a área de trabalho do Windows e um quick launcher portátil (código fechado, distribuído via Releases).
 - **Repositório:** *[https://github.com/lszxpro/GlassDesk]*
+
+
 
 ## Como eu trabalho
 - Foco em **produto funcionando**, interface limpa e testes reais no navegador ou no PC.
