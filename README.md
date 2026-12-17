@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o luan (`lszxpro`)
 
-<!--
-**lszxpro/lszxpro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crio jogos no navegador, ferramentas para desktop e protótipos de apps usando **vibe coding** — eu defino a ideia, a arquitetura, os testes e o polimento, enquanto agentes de IA geram e iteram o código.
 
-Here are some ideas to get you started:
+Aqui no GitHub eu subo apenas os projetos que já dão para abrir, testar ou usar de verdade.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+### VoxelCraft
+Protótipo de jogo sandbox 3D estilo voxel que roda direto no navegador com Three.js.
+- **Jogar online:** [VoxelCraft no GitHub Pages](https://lszxpro.github.io/VoxelCraft-public/index.html)
+- **Repositório:** [lszxpro/VoxelCraft-public](https://github.com/lszxpro/VoxelCraft-public)
+
+### Glass Desk
+Coleção de widgets para a área de trabalho do Windows e um quick launcher portátil (código fechado, distribuído via Releases).
+- **Repositório:** *[https://github.com/lszxpro/GlassDesk]*
+
+## Como eu trabalho
+- Foco em **produto funcionando**, interface limpa e testes reais no navegador ou no PC.
+- Transparência sobre o uso de IA no desenvolvimento — cada projeto traz o aviso de status (*protótipo*, *portátil*, *em desenvolvimento*) e como testar.
