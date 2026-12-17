@@ -18,6 +18,7 @@ Protótipo de jogo sandbox 3D estilo voxel que roda direto no navegador com Thre
 Coleção de widgets para a área de trabalho do Windows e um quick launcher portátil (código fechado, distribuído via Releases).
 - **Repositório:** *[https://github.com/lszxpro/GlassDesk]*
 
+<img width="1242" height="882" alt="image" src="https://github.com/user-attachments/assets/c3128a01-c865-413a-8d39-352a11cd2820" />
 
 
 ## Como eu trabalho
