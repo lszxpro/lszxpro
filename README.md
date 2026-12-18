@@ -1,4 +1,4 @@
-# Olá, eu sou o luan (`lszxpro`)
+# Oi, eu sou o luan (`lszxpro`)
 
 Crio jogos no navegador, ferramentas para desktop e protótipos de apps usando **vibe coding** — eu defino a ideia, a arquitetura, os testes e o polimento, enquanto agentes de IA geram e iteram o código.
 
