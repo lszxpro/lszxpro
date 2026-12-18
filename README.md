@@ -1,6 +1,6 @@
 # Oi, eu sou o luan (`lszxpro`)
 
-Crio jogos no navegador, ferramentas para desktop e protótipos de apps usando **vibe coding** — eu defino a ideia, a arquitetura, os testes e o polimento, enquanto agentes de IA geram e iteram o código.
+Crio jogos no navegador, ferramentas para desktop e protótipos de apps usando **vibe coding** — eu defino a ideia, a arquitetura, os testes e o polimento, enquanto agentes de IA geram e melhoram o código.
 
 Aqui no GitHub eu subo apenas os projetos que já dão para abrir, testar ou usar de verdade.
 
